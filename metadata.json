@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Seguimiento de Consumos y Facturación SaaS",
+  "description": "Arquitectura integral y sandbox interactivo de 3 capas: MySQL DDL, Node.js/Express middlewares y Dashboard Vue 3 + Vuetify para planes Unitario, Team y Empresas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
